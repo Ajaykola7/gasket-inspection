@@ -1,0 +1,286 @@
+{
+ "sweep": {
+  "0.0": {
+   "false_rejects": 0,
+   "good": 700,
+   "escapes": 10,
+   "bad": 700,
+   "by_kind": {
+    "size": [
+     0,
+     100
+    ],
+    "hole size": [
+     1,
+     100
+    ],
+    "hole position": [
+     0,
+     100
+    ],
+    "missing hole": [
+     0,
+     100
+    ],
+    "nick": [
+     4,
+     100
+    ],
+    "flash": [
+     4,
+     100
+    ],
+    "slug in hole": [
+     1,
+     100
+    ]
+   }
+  },
+  "0.01": {
+   "false_rejects": 0,
+   "good": 700,
+   "escapes": 5,
+   "bad": 700,
+   "by_kind": {
+    "size": [
+     0,
+     100
+    ],
+    "hole size": [
+     0,
+     100
+    ],
+    "hole position": [
+     0,
+     100
+    ],
+    "missing hole": [
+     0,
+     100
+    ],
+    "nick": [
+     1,
+     100
+    ],
+    "flash": [
+     3,
+     100
+    ],
+    "slug in hole": [
+     1,
+     100
+    ]
+   }
+  },
+  "0.02": {
+   "false_rejects": 0,
+   "good": 700,
+   "escapes": 4,
+   "bad": 700,
+   "by_kind": {
+    "size": [
+     0,
+     100
+    ],
+    "hole size": [
+     0,
+     100
+    ],
+    "hole position": [
+     0,
+     100
+    ],
+    "missing hole": [
+     0,
+     100
+    ],
+    "nick": [
+     1,
+     100
+    ],
+    "flash": [
+     2,
+     100
+    ],
+    "slug in hole": [
+     1,
+     100
+    ]
+   }
+  },
+  "0.03": {
+   "false_rejects": 0,
+   "good": 700,
+   "escapes": 2,
+   "bad": 700,
+   "by_kind": {
+    "size": [
+     0,
+     100
+    ],
+    "hole size": [
+     0,
+     100
+    ],
+    "hole position": [
+     0,
+     100
+    ],
+    "missing hole": [
+     0,
+     100
+    ],
+    "nick": [
+     0,
+     100
+    ],
+    "flash": [
+     1,
+     100
+    ],
+    "slug in hole": [
+     1,
+     100
+    ]
+   }
+  },
+  "0.05": {
+   "false_rejects": 44,
+   "good": 700,
+   "escapes": 0,
+   "bad": 700,
+   "by_kind": {
+    "size": [
+     0,
+     100
+    ],
+    "hole size": [
+     0,
+     100
+    ],
+    "hole position": [
+     0,
+     100
+    ],
+    "missing hole": [
+     0,
+     100
+    ],
+    "nick": [
+     0,
+     100
+    ],
+    "flash": [
+     0,
+     100
+    ],
+    "slug in hole": [
+     0,
+     100
+    ]
+   }
+  }
+ },
+ "fresh_0.03": {
+  "false_rejects": 0,
+  "good": 700,
+  "escapes": 1,
+  "bad": 700,
+  "by_kind": {
+   "size": [
+    0,
+    100
+   ],
+   "hole size": [
+    0,
+    100
+   ],
+   "hole position": [
+    0,
+    100
+   ],
+   "missing hole": [
+    0,
+    100
+   ],
+   "nick": [
+    0,
+    100
+   ],
+   "flash": [
+    1,
+    100
+   ],
+   "slug in hole": [
+    0,
+    100
+   ]
+  }
+ },
+ "gauge": {
+  "Whole pixels, fixed threshold": {
+   "width": {
+    "repeatability": 0.004537052950569225,
+    "reproducibility": 0.03402084744295505,
+    "gauge": 0.034322046999167896,
+    "part": 0.016618396818425595,
+    "percent_tolerance": 68.6440939983358
+   },
+   "hole": {
+    "repeatability": 0.0018751049463581562,
+    "reproducibility": 0.030136236377201572,
+    "gauge": 0.03019451542155337,
+    "part": 0.012793398133553957,
+    "percent_tolerance": 90.5835462646601
+   }
+  },
+  "Sub-pixel, halfway level": {
+   "width": {
+    "repeatability": 0.003453483743225062,
+    "reproducibility": 0.005545063333209498,
+    "gauge": 0.006532555191808502,
+    "part": 0.016313265215493263,
+    "percent_tolerance": 13.065110383617005
+   },
+   "hole": {
+    "repeatability": 0.0007297621960104804,
+    "reproducibility": 0.005386809744013244,
+    "gauge": 0.00543601619579284,
+    "part": 0.012703368979261229,
+    "percent_tolerance": 16.30804858737852
+   }
+  }
+ },
+ "light": [
+  [
+   0.8,
+   -0.05466058258848666,
+   -0.0033786478267705256
+  ],
+  [
+   1.0,
+   0.007468128674043034,
+   -0.0030360375200891576
+  ],
+  [
+   1.2,
+   0.0406068165028243,
+   -0.0032491133040733478
+  ],
+  [
+   1.4,
+   0.0636392070243475,
+   0.011690392502142627
+  ],
+  [
+   1.6,
+   0.08062182713579252,
+   0.03139630648265654
+  ],
+  [
+   2.0,
+   0.10778373876412906,
+   0.06012773711848221
+  ]
+ ]
+}
