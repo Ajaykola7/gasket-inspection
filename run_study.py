@@ -84,7 +84,7 @@ def figure(path, light):
     ax[3].set_ylabel("hole diameter error (microns)")
     ax[3].legend(frameon=False, fontsize=9)
     fig.tight_layout()
-    fig.savefig(path, dpi=110)
+    fig.savefig(path, dpi=110, metadata={"Software": None})
 
 
 def main():
